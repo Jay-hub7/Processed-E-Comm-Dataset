@@ -1,1 +1,16 @@
-# Processed-E-Comm-Dataset
+# print("FINAL OBSERVATIONS")
+print("=" * 50)
+
+print(f"1. The Orders dataset contains {orders_df.shape[0]} orders.")
+print(f"2. The Customers dataset contains {customers_df.shape[0]} customers.")
+print(f"3. The Products dataset contains {products_df.shape[0]} products.")
+print(f"4. The final processed dataset contains {processed_df.shape[0]} rows and {processed_df.shape[1]} columns.")
+print(f"5. Total quantity sold is {processed_df['Quantity'].sum()} units.")
+print(f"6. Total sales are ₹{processed_df['Total_Price'].sum():,.2f}.")
+print(f"7. The top-selling category is {category_sales.idxmax()}.")
+print(f"8. The city with the highest sales is {city_sales.idxmax()}.")
+print("9. Order dates were converted to DateTime format.")
+print("10. Month, day, and day-of-week columns were extracted.")
+print("11. The datasets were merged using Customer_ID and Product_ID.")
+print("12. concat() was used to combine DataFrames.")
+print("13. apply() was used to calculate Total_Price.")
